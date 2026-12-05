@@ -3,6 +3,84 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=decvice-width, initial-scale=1.0" />
-        <title>Eight-Thousanders</title>
+        <title>Eight-Thousanders  | Highest Mountains on Earth</title>
+        <link rel="style.css"/>
     </head>
+    <body>
+
+        <!--navigationn-->
+        <header class="navbar">
+            <div class="container nav-content">
+                <a href="#home" class="logo">8000M<span>PEAKS</span></a>
+
+                <nav class="nav-links" id="navlinks">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#peaks">Peaks</a>
+                </nav>
+
+                <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu">☰</button>
+            </div>
+        </header>
+        <!--hero secction-->
+        <section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <p class="eyebrow">Above the Death Zone</p>
+                <h1>The Highest Mountains on Earth</h1>
+                <p class="hero-subtitle">
+                    Explore the 14 towering peaks that rise over 8,000 meters above sea level across the Himalayas and Karakoram.
+                </p>
+                <a href="#peaks" class="btn-primary">Explore the peaks</a>
+            </div>
+        </section>
+
+        <!--about section-->
+        <section id="about" class="about">
+            <div class ="container about-grid">
+                <div class="about-text">
+                    <h2>What Are The Eight-Thousanders?</h2>
+                    <p>
+                        Only 14 mountains on Earth exceed 8,000 meters (26,247 feet) in elevation. Every single one is located in the Himalayan and karakoram mountain ranges in Asia.
+                    </p>
+                    <p>
+                        Above 8,000 meters lies the "Death Zone," Where atmospheric pressure is too low to susain human life for extended periods.
+                    </p>
+                </div>
+
+                <div class="stats-box">
+                    <div class="stat">
+                        <h3>14</h3>
+                        <span>Total Peaks</span>
+                    </div>
+                    <div class="stat">
+                      <h3>8,848.86</h3>
+                      <span>Highest point</span>  
+                    </div>
+                    <div class="stat">
+                        <h3>8</h3>
+                        <span>Located in Nepal</span>
+                    </div>
+                 </div>
+            </div>
+        </section>
+        <!--Peaks photo-->
+        <section id="peaks" class="peaks">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Featured peaks</h2>
+                    <div class="filters">
+                        <button class="filter-btn active" data-range="all">All</button>
+                        <button class="filter-btn" data-range="Himalayas">Himalayas</button>
+                         <button class="filter-btn" data-range="Karakoram">Karakoram</button>
+                    </div>
+                </div>
+
+                <!--JavaScript injects mountain catds here-->
+                <div class="Peaks-grid" id="peaksGrid"></div>
+                </div>
+        </section>
+
+    </body>
+
 </html>
