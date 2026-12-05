@@ -4,11 +4,11 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=decvice-width, initial-scale=1.0" />
         <title>Eight-Thousanders  | Highest Mountains on Earth</title>
-        <link rel="style.css"/>
+        <link rel="stylesheet" href="style.css" />
     </head>
     <body>
 
-        <!--navigationn-->
+        <!--navigationn--> 
         <header class="navbar">
             <div class="container nav-content">
                 <a href="#home" class="logo">8000M<span>PEAKS</span></a>
@@ -80,6 +80,25 @@
                 <div class="Peaks-grid" id="peaksGrid"></div>
                 </div>
         </section>
+        <!--footer-->
+        <footer class="footer">
+            <div class="container">
+                <p>&copy; 2026 8000M peaks Archive.Built to explore the roof of the world</p>
+            </div>
+        </footer>
+
+        <div class="modal" id="peakModal">
+            <div class="modal-card">
+                <button class="close-btn" id="closeModal">&times;</button>
+                <img id="modalImg" src="" alt="" />
+                <div class="modal-body">
+                    <span class="badge" id="modalRange"></span>
+                    <h3 id="modalIName"></h3>
+                    <p class="modal-meta" id="modalMeta"></p>
+                    <p id="modalDesc"></p> 
+                </div>
+            </div>
+        </div>
 
     </body>
 
